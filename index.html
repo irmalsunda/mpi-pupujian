@@ -43,6 +43,13 @@ button{font:inherit;cursor:pointer}
 .progress span{display:block;height:100%;background:var(--terracotta);width:0;transition:.3s}
 .content{display:none}.content.active{display:block}
 .back{border:0;background:transparent;color:var(--wine);font-weight:750;padding:5px 0;margin-bottom:12px}
+
+.page-nav{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:18px 0 22px;padding:12px;background:#fffaf4;border:1px solid var(--line);border-radius:14px}
+.page-nav button{border:1px solid var(--line);background:white;color:var(--wine);padding:10px 15px;border-radius:10px;font-weight:700}
+.page-nav button:disabled{opacity:.35;cursor:not-allowed}
+.page-nav .page-nav-label{font-size:12px;color:var(--muted);text-align:center}
+@media(max-width:560px){.page-nav{gap:7px}.page-nav button{padding:9px 10px;font-size:12px}.page-nav .page-nav-label{display:none}}
+
 .lesson-head{background:linear-gradient(110deg,var(--wine),var(--terracotta));color:white;padding:24px;border-radius:18px;margin-bottom:16px}
 .lesson-head h2{font-family:Georgia,serif;font-size:27px;margin:5px 0}
 .lesson-head p{color:#f4e5de;margin:0;line-height:1.55}
@@ -141,7 +148,7 @@ th{color:var(--wine);background:#f8f0e9}
 <section id="pangwanoh" class="content">
  <button class="back" onclick="openPage('home')">← Beranda</button>
  <div class="lesson-head">
-  <span class="eyebrow">BAGÉAN 01</span>
+  <span class="eyebrow">KACA 01</span>
   <h2>Pangwanoh</h2>
   <p>Tujuan, capaian, jeung alur diajar pupujian Basa Sunda kelas VII.</p>
  </div>
@@ -246,14 +253,13 @@ th{color:var(--wine);background:#f8f0e9}
  <div class="panel">
   <h3>Hayu ngamimitian!</h3>
   <p>Sanggeus maca CP, TP, jeung ATP, urang siap ngulik sajarah, eusi, wangun, jeung lantunan pupujian.</p>
-  <button class="primary" onclick="complete('pangwanoh');openPage('sajarah')">Bagéan ieu geus kaharti →</button>
  </div>
 </section>
 
 
 <section id="sajarah" class="content">
  <button class="back" onclick="openPage('home')">← Beranda</button>
- <div class="lesson-head"><span class="eyebrow">BAGÉAN 02</span><h2>Sajarah Pupujian</h2><p>Ngaguar gelarna tradisi pupujian dina kahirupan masarakat Sunda.</p></div>
+ <div class="lesson-head"><span class="eyebrow">KACA 02</span><h2>Sajarah Pupujian</h2><p>Ngaguar gelarna tradisi pupujian dina kahirupan masarakat Sunda.</p></div>
  <div class="panel">
   <h3>Asal-usul pupujian di Tatar Sunda</h3>
   <p>Pupujian raket patalina jeung asupna agama Islam di Tatar Sunda. Nalika ajaran Islam sumebar, masjid, musola, pasantrén, madrasah, jeung tempat pangajian jadi puseur kagiatan diajar agama. Dina éta lingkungan, ajaran jeung piwuruk agama ditepikeun ku rupa-rupa cara, salah sahijina ngaliwatan rumpaka anu dinadomkeun.</p>
@@ -294,13 +300,12 @@ th{color:var(--wine);background:#f8f0e9}
    <li><a href="https://journal.uinsgd.ac.id/index.php/jat/article/view/3039" target="_blank" rel="noopener">Pupujian (Shalawatan) sebelum Shalat Berjama’ah (2018)</a> — pedaran ngeunaan tradisi pupujian jeung sumber téksna.</li>
    <li><a href="https://katalog.kairaga.com/detail?id=1163" target="_blank" rel="noopener">Katalog Naskah Pupujian</a> — katerangan salah sahiji naskah basa Sunda aksara Pégon anu diperkirakeun ti abad ka-19.</li>
   </ul>
-  <button class="primary" onclick="complete('sajarah');openPage('wawasan')">Bagéan ieu geus kaharti →</button>
  </div>
 </section>
 
 <section id="wawasan" class="content">
  <button class="back" onclick="openPage('home')">← Beranda</button>
- <div class="lesson-head"><span class="eyebrow">BAGÉAN 02</span><h2>Wawasan Pupujian</h2><p>Mikanyaho wangenan, ciri, fungsi, jeung tempat hirupna pupujian.</p></div>
+ <div class="lesson-head"><span class="eyebrow">KACA 02</span><h2>Wawasan Pupujian</h2><p>Mikanyaho wangenan, ciri, fungsi, jeung tempat hirupna pupujian.</p></div>
  <div class="panel"><h3>Naon ari pupujian?</h3>
   <p><b>Pupujian</b> nyaéta karya sastra wangun puisi buhun atawa basa ugeran anu eusina ngandung puja-puji ka Alloh Swt., solawat ka Nabi Muhammad saw., doa, pépéling, jeung pangajaran agama. Pupujian biasana dinadomkeun ku wirahma anu basajan, utamana di masjid, musola, jeung pasantrén.</p>
   <p>Dina tradisi masarakat Sunda, pupujian mindeng dinadomkeun bari nungguan waktu solat berjamaah, contona dina waktu antara adan jeung komat. Aya ogé pupujian anu dinadomkeun dina kagiatan pangajian atawa acara kaagamaan.</p>
@@ -314,13 +319,12 @@ th{color:var(--wine);background:#f8f0e9}
  </div>
  <div class="panel"><h3>Di mana pupujian hirup?</h3><p>Pupujian bisa kapanggih dina kahirupan masarakat Sunda, utamana di masjid, musola, pasantrén, jeung kagiatan pangajian. Tapi kabiasaan unggal lembur bisa béda. Aya pupujian anu masih mindeng dinadomkeun, aya ogé anu geus jarang kadéngé.</p>
   <div class="note"><b>Panalungtikan lokal Pandéglang:</b> tanyakeun ka kolot, guru ngaji, atawa pangurus masjid ngeunaan pupujian anu biasa dinadomkeun di lembur. Catet judul atawa padalisan bubukana, iraha ditembangkeun, saha anu biasa nganadomkeun, sarta naha aya rékamanana. Ulah nganggap hiji conto pasti aya di sakabéh lembur saméméh dipariksa langsung.</div>
-  <button class="primary" onclick="complete('wawasan');openPage('eusi')">Bagéan ieu geus kaharti →</button>
  </div>
 </section>
 
 <section id="eusi" class="content">
  <button class="back" onclick="openPage('home')">← Beranda</button>
- <div class="lesson-head"><span class="eyebrow">BAGÉAN 03</span><h2>Rupa-rupa Eusi Pupujian</h2><p>Pupujian bisa dipasing-pasing dumasar kana maksud jeung eusi anu ditepikeun.</p></div>
+ <div class="lesson-head"><span class="eyebrow">KACA 03</span><h2>Rupa-rupa Eusi Pupujian</h2><p>Pupujian bisa dipasing-pasing dumasar kana maksud jeung eusi anu ditepikeun.</p></div>
  <div class="panel"><h3>1. Muji kaagungan Alloh</h3><p>Eusina ngagungkeun kakawasaan, sipat, jeung kaasih Alloh Swt.</p><div class="story-quote">Alloh Anu Maha Akbar
 nu rahmatna Maha jembar
 Nu Maha Welas ngaganjar
@@ -342,12 +346,11 @@ opat ngusap sabagian sirahna
 lima ngumbah suku dua jeung muncangna
 genep tartib sing puguh runtuyanana</div><p class="small">Conto pangajaran fikih anu ditepikeun ngaliwatan pupujian/nadoman.</p>
  <div class="note"><b>Catetan:</b> Dina sababaraha pustaka, eusi pupujian dipasing-pasing jadi lima atawa genep golongan. Bédana gumantung kana cara panalungtik ngagolongkeun doa, tobat, jeung paménta safaat.</div>
- <button class="primary" onclick="complete('eusi');openPage('wangun')">Bagéan ieu geus kaharti →</button></div>
 </section>
 
 <section id="wangun" class="content">
  <button class="back" onclick="openPage('home')">← Beranda</button>
- <div class="lesson-head"><span class="eyebrow">BAGÉAN 04</span><h2>Wangun jeung Kaédah Basa</h2><p>Nengetan susunan rumpaka, purwakanti, wirahma, jeung kecap serepan dina pupujian.</p></div>
+ <div class="lesson-head"><span class="eyebrow">KACA 04</span><h2>Wangun jeung Kaédah Basa</h2><p>Nengetan susunan rumpaka, purwakanti, wirahma, jeung kecap serepan dina pupujian.</p></div>
  <div class="panel"><h3>Padalisan jeung pada</h3><p><b>Padalisan</b> nyaéta jajaran atawa baris dina puisi. Sababaraha padalisan anu ngahiji jadi hiji bagian disebut <b>pada</b> atawa bait.</p><p>Pupujian Sunda mindeng diwangun ku opat padalisan dina sapada, sanajan aya ogé anu diwangun ku dua, genep, atawa leuwih padalisan.</p></div>
  <div class="panel"><h3>Purwakanti</h3><p><b>Purwakanti</b> nyaéta padeukeutna atawa sasaruaan sora dina kecap atawa padalisan. Dina pupujian, purwakanti bisa kapanggih dina sora tungtung padalisan.</p><div class="story-quote">Allah Anu Maha Akbar
 nu rahmatna Maha jembar
@@ -379,12 +382,11 @@ ka jalma nu ta'at sabar</div><p>Tengetan sora tungtung kecap: <i>Akbar – jemba
  </div>
  <div class="panel"><h3>Wirahma jeung lentong</h3><p><b>Wirahma</b> nyaéta alunan atawa turun-naékna sora nalika pupujian dinadomkeun. Lentong jeung wirahma bisa béda-béda dumasar kana kabiasaan masarakat, guru ngaji, atawa pasantrén.</p><ul><li>Ulah ngebut teuing nalika nganadomkeun.</li><li>Jelaskeun sora unggal kecap.</li><li>Tengetan eureunna sora dina tungtung padalisan.</li><li>Jaga kasaluyuan jeung wirahma anu biasa dipaké di lingkunganana.</li></ul></div>
  <div class="panel"><h3>Ngulik unsur pupujian</h3><table><tr><th>Unsur</th><th>Patarosan pikeun nganalisis</th></tr><tr><td>Téma/eusi</td><td>Naon poko anu dibahas dina rumpaka?</td></tr><tr><td>Padalisan jeung pada</td><td>Sabaraha baris dina unggal pada?</td></tr><tr><td>Purwakanti</td><td>Sora naon anu padeukeut dina tungtung padalisan?</td></tr><tr><td>Wirahma</td><td>Kumaha cara rumpaka dinadomkeun?</td></tr><tr><td>Amanat</td><td>Naon naséhat atawa ajén anu bisa dicokot?</td></tr></table>
- <button class="primary" onclick="complete('wangun');openPage('audio')">Bagéan ieu geus kaharti →</button></div>
 </section>
 
 <section id="audio" class="content">
  <button class="back" onclick="openPage('home')">← Beranda</button>
- <div class="lesson-head"><span class="eyebrow">BAGÉAN 06</span><h2>Pemutar Audio Pupujian</h2><p>Tengetan rumpaka, déngékeun nadomna, laju talungtik eusi jeung amanatna.</p></div>
+ <div class="lesson-head"><span class="eyebrow">KACA 06</span><h2>Pemutar Audio Pupujian</h2><p>Tengetan rumpaka, déngékeun nadomna, laju talungtik eusi jeung amanatna.</p></div>
  <div class="note"><b>Pituduh:</b> Rumpaka di handap ieu dicutat tina bahan anu disadiakeun ku guru. Pamuter audio geus disiapkeun pikeun unggal golongan. Pikeun ngahirupkeunana, simpen rékaman MP3 dina folder <code>audio</code> kalayan ngaran file anu geus ditangtukeun. Rumpaka diputer sakumaha naskah sumberna.</div>
 
  <div class="audio-card">
@@ -560,13 +562,12 @@ ka surgana anu langgeng</div>
  <div class="panel">
   <h3>Dokuméntasi pupujian lokal Pandéglang</h3>
   <p>Murid bisa nambahan koléksi ku cara ngawawancara kolot, guru ngaji, ajengan, atawa pangurus masjid. Catet judul pupujian, rumpaka, tempat jeung waktu dinadomkeun, narasumber, sarta idin pikeun ngagunakeun rékamanana.</p>
-  <button class="primary" onclick="complete('audio');openPage('evaluasi')">Bagéan ieu geus kaharti — ka Évaluasi →</button>
  </div>
 </section>
 
 <section id="evaluasi" class="content">
  <button class="back" onclick="openPage('home')">← Beranda</button>
- <div class="lesson-head"><span class="eyebrow">BAGÉAN 07</span><h2>Évaluasi jeung Kaulinan</h2><p>Uji pamahaman ngeunaan pupujian ngaliwatan soal pilihan ganda, benar–salah, uraian, jeung kaulinan.</p></div>
+ <div class="lesson-head"><span class="eyebrow">KACA 07</span><h2>Évaluasi jeung Kaulinan</h2><p>Uji pamahaman ngeunaan pupujian ngaliwatan soal pilihan ganda, benar–salah, uraian, jeung kaulinan.</p></div>
  <div class="panel"><h3>Pilih kagiatan</h3><div class="navrow">
   <button id="tabQuiz" class="active" onclick="showEval('quiz')">Evaluasi</button>
   <button id="tabGame" onclick="showEval('game')">Kaulinan: Détéktif Pupujian</button>
@@ -634,8 +635,11 @@ const $=id=>document.getElementById(id);
 const VISITOR_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxKZ7xOqBHaptQ3rMJs_ta3V8D6YIo5c5Ekc8P__Fj_eMOlhLottJUEFa6V76OR4N28/exec';
 function deviceId(){let id=localStorage.getItem('mpiPupujianDeviceId');if(!id){id=(crypto.randomUUID?crypto.randomUUID():'pupujian-'+Date.now()+'-'+Math.random().toString(36).slice(2));localStorage.setItem('mpiPupujianDeviceId',id)}return id}
 function prepareVisitorForm(){
- $('visitorName').value=localStorage.getItem('mpiPupujianNama')||'';
- $('visitorOrigin').value=localStorage.getItem('mpiPupujianAsal')||'';
+ const savedName=localStorage.getItem('mpiPupujianNama')||'';
+ const savedOrigin=localStorage.getItem('mpiPupujianAsal')||'';
+ $('visitorName').value=savedName;
+ $('visitorOrigin').value=savedOrigin;
+ if(savedName.trim()&&savedOrigin){$('visitorGate').style.display='none'}
  $('visitorForm').addEventListener('submit',async e=>{
   e.preventDefault();const nama=$('visitorName').value.trim(),asal=$('visitorOrigin').value;
   if(!nama||!asal){$('visitorError').textContent='Ngaran jeung asal kudu dieusian heula.';return}
@@ -653,7 +657,44 @@ let state={done:[],best:null,pgScore:null,bsScore:null};
 try{state={...state,...JSON.parse(localStorage.getItem('mpiPupujianProgress')||'{}')}}catch(e){}
 function save(){try{localStorage.setItem('mpiPupujianProgress',JSON.stringify(state))}catch(e){}updateStats()}
 function complete(id){if(!state.done.includes(id))state.done.push(id);save()}
-function openPage(id){document.querySelectorAll('.content').forEach(x=>x.classList.remove('active'));$(id).classList.add('active');window.scrollTo({top:0,behavior:'smooth'});if(id==='evaluasi'){showEval('quiz');if(!quizStarted)startQuiz()}updateStats()}
+const pageOrder=['pangwanoh','sajarah','wawasan','eusi','wangun','audio','evaluasi'];
+const pageTitles={pangwanoh:'Pangwanoh',sajarah:'Sajarah Pupujian',wawasan:'Wawasan Pupujian',eusi:'Rupa-rupa Eusi',wangun:'Wangun jeung Basa',audio:'Pemutar Audio',evaluasi:'Evaluasi'};
+function addPageNavigation(){
+ document.querySelectorAll('.content:not(#home)').forEach(section=>{
+  if(section.querySelector('.page-nav'))return;
+  const nav=document.createElement('div');nav.className='page-nav';
+  const prev=document.createElement('button');prev.type='button';prev.textContent='← Saméméhna';
+  const label=document.createElement('span');label.className='page-nav-label';
+  const next=document.createElement('button');next.type='button';next.textContent='Saterusna →';
+  nav.append(prev,label,next);section.append(nav);
+  prev.addEventListener('click',()=>{const i=pageOrder.indexOf(section.id);if(i>0)openPage(pageOrder[i-1])});
+  next.addEventListener('click',()=>{const i=pageOrder.indexOf(section.id);if(i>=0&&i<pageOrder.length-1)openPage(pageOrder[i+1])});
+ });
+}
+function openPage(id,scroll=true){
+ const target=$(id);if(!target)return;
+ document.querySelectorAll('.content').forEach(x=>x.classList.remove('active'));
+ target.classList.add('active');
+ if(id==='home'){history.replaceState(null,'',location.pathname+location.search)}
+ else{history.replaceState(null,'','#'+id)}
+ if(scroll)window.scrollTo({top:0,behavior:'smooth'});
+ if(id==='evaluasi'){showEval('quiz');if(!quizStarted)startQuiz()}
+ updatePageNavigation();updateStats();
+}
+function updatePageNavigation(){
+ const active=document.querySelector('.content.active');
+ if(!active||active.id==='home')return;
+ const i=pageOrder.indexOf(active.id),nav=active.querySelector('.page-nav');
+ if(!nav)return;
+ const buttons=nav.querySelectorAll('button');
+ buttons[0].disabled=i<=0;buttons[1].disabled=i<0||i>=pageOrder.length-1;
+ nav.querySelector('.page-nav-label').textContent=`Kaca ${i+1} ti ${pageOrder.length} · ${pageTitles[active.id]||''}`;
+}
+function restoreCurrentPage(){
+ const requested=(location.hash||'').slice(1);
+ const page=pageOrder.includes(requested)?requested:'home';
+ openPage(page,false);
+}
 function updateStats(){let n=sections.filter(id=>state.done.includes(id)).length,p=Math.round(n/sections.length*100);$('doneCount').textContent=n+'/'+sections.length;$('progressPct').textContent=p+'%';$('progressLabel').textContent=p+'%';$('progressBar').style.width=p+'%';$('bestScore').textContent=state.best===null?'—':state.best+'%'}
 function showEval(which){['quiz','game','result'].forEach(x=>{$(x+'View').style.display=x===which?'block':'none';$('tab'+x[0].toUpperCase()+x.slice(1)).classList.toggle('active',x===which)});if(which==='result')renderResults();if(which==='game'&&!gameStarted)startGame();if(which==='quiz'&&!quizStarted)startQuiz()}
 function renderResults(){let names={pangwanoh:'Pangwanoh',sajarah:'Sajarah Pupujian',wawasan:'Wawasan Pupujian',eusi:'Rupa-rupa Eusi',wangun:'Wangun jeung Basa',audio:'Pemutar Audio'};let f=sections.filter(x=>state.done.includes(x));$('completedList').textContent=f.length?f.map(x=>names[x]).join(' · '):'Can aya bagéan anu diréngsékeun.';let p=Math.round(f.length/sections.length*100);$('resultBar').style.width=p+'%';$('resultPercent').textContent='Kamajuan '+p+'%';$('resultScore').textContent=state.best===null?'—':state.best+'%';$('evalSummary').textContent=`Pilihan Ganda: ${state.pgScore==null?'can réngsé':state.pgScore+'/100'} · Benar–Salah: ${state.bsScore==null?'can réngsé':state.bsScore+'/100'} · Uraian: dipariksa ku guru.`}
@@ -780,7 +821,7 @@ let gameIndex=0,gamePoints=0,gameLocked=false,gameStarted=false;
 function startGame(){gameStarted=true;gameIndex=0;gamePoints=0;$('gameScore').textContent='Skor: 0 / 100';$('restartGame').style.display='none';renderGame()}
 function renderGame(){let q=gameQuestions[gameIndex];$('gameText').textContent=q.t;$('gameQuestion').textContent=q.q;$('gameOptions').innerHTML='';$('gameFeedback').innerHTML='';$('nextGame').style.display='none';$('gameTitle').textContent=`Detektif Pupujian · Tantangan ${gameIndex+1} ti ${gameQuestions.length}`;$('gameDesc').textContent='Baca rumpaka, talungtik eusina, tuluy pilih jawaban anu pangmerenahna.';gameLocked=false;q.o.forEach((v,i)=>{let b=document.createElement('button');b.className='quiz-option';b.textContent=String.fromCharCode(65+i)+'. '+v;b.onclick=()=>{if(gameLocked)return;gameLocked=true;let ok=i===q.a;if(ok)gamePoints+=20;$('gameFeedback').innerHTML=`<div class="feedback ${ok?'good':'bad'}"><b>${ok?'Bener! +20 poin':'Can bener.'}</b> ${q.e}</div>`;$('gameScore').textContent='Skor: '+gamePoints+' / 100';$('nextGame').style.display='inline-block';$('nextGame').textContent=gameIndex===gameQuestions.length-1?'Tingali hasil':'Tantangan saterusna →';b.classList.add('selected')};$('gameOptions').append(b)})}
 function nextGame(){if(gameIndex<gameQuestions.length-1){gameIndex++;renderGame()}else{$('gameTitle').textContent='Kaulinan réngsé!';$('gameQuestion').textContent='Skor ahir: '+gamePoints+' / 100';$('gameText').textContent='Manéh geus ngaréngsékeun sakabéh tantangan Détéktif Pupujian.';$('gameOptions').innerHTML='';$('gameFeedback').innerHTML=`<div class="feedback ${gamePoints>=60?'good':'bad'}">${gamePoints>=80?'Luar biasa! Manéh geus maham eusi pupujian.':'Hadé, terus latihan deui sangkan leuwih paham.'}</div>`;$('nextGame').style.display='none';$('restartGame').style.display='inline-block';state.best=Math.max(state.best??0,gamePoints);complete('evaluasi');save()}}
-updateStats();prepareVisitorForm();
+addPageNavigation();updateStats();prepareVisitorForm();restoreCurrentPage();
 </script>
 </body>
 </html>
